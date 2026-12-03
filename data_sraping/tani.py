@@ -21,7 +21,7 @@ def main():
             return
 
         # Liste sayfasından ilk ilanın URL'sini al
-        liste_url = "https://www.hepsiemlak.com/ankara-kiralik?page=1"
+        liste_url = "https://www.xxxxxxxx.com/ankara-kiralik?page=1"
         print(f"Liste sayfası yükleniyor...")
         page.goto(liste_url, wait_until="domcontentloaded", timeout=60000)
         time.sleep(5)
@@ -40,7 +40,7 @@ def main():
         if not link:
             link = ilk.find('a', href=True)
         href = link['href'] if link else None
-        detay_url = href if (href and href.startswith('http')) else "https://www.hepsiemlak.com" + href
+        detay_url = href if (href and href.startswith('http')) else "https://www.xxxxxxxxxx.com" + href
         print(f"\nDetay URL: {detay_url}")
 
         # --- DETAY SAYFASI ---
