@@ -170,7 +170,7 @@ def main():
         for page_num in range(13, 300):
 
             target_url = (
-                f"https://www.hepsiemlak.com/"
+                f"https://www.xxxxxxxxxxx.com/"
                 f"ankara-kiralik?page={page_num}"
             )
 
@@ -224,7 +224,7 @@ def main():
                             url = (
                                 href
                                 if href.startswith('http')
-                                else "https://www.hepsiemlak.com" + href
+                                else "https://www.xxxxxxxxxxx.com" + href
                             )
                         else:
                             url = "-"
