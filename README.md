@@ -1,17 +1,17 @@
-# 🏠 Ankara Emlak Veri Kazıma Projesi (Web Scraping)
+#  Ankara Emlak Veri Kazıma Projesi (Web Scraping)
 
 Bu proje, **Playwright** ve **BeautifulSoup** kütüphaneleri kullanılarak dinamik web sayfalarından Ankara lokasyonlu satılık konut verilerini otonom bir şekilde toplamak için geliştirilmiştir. 
 
 
 
-## 🚀 Öne Çıkan Özellikler
+##  Öne Çıkan Özellikler
 
 * **Dinamik İçerik Yönetimi:** Playwright sayesinde JavaScript tabanlı yüklenen içerikler başarıyla çekilir.
 * **Anti-Bot Çözümü (CDP):** `connect_over_cdp` yöntemiyle mevcut bir Chrome oturumuna bağlanarak, web sitelerinin bot koruma mekanizmaları (anti-bot) aşılmıştır.
 * **Derinlemesine Kazıma:** Sadece liste sayfaları değil, her ilanın detay sayfasına girilerek; **kat sayısı, ilan tarihi ve detaylı konum** gibi kritik veriler toplanmaktadır.
 * **Hata Yönetimi:** Script, veri çekme sırasında oluşabilecek hatalara karşı (ilan silinmesi, bağlantı kopması vb.) dayanıklıdır ve işlemine kesintisiz devam eder.
 
-## 🛠 Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 * **Python 3.x**
 * **Playwright:** Modern ve hızlı tarayıcı otomasyonu.
@@ -19,14 +19,14 @@ Bu proje, **Playwright** ve **BeautifulSoup** kütüphaneleri kullanılarak dina
 * **Pandas / CSV:** Verilerin yapılandırılmış formatta saklanması.
 * **Regular Expressions (re):** Metin tabanlı verilerin temizlenmesi ve düzenlenmesi.
 
-## 📋 Proje Mimarisi
+##  Proje Mimarisi
 
 1.  **Bağlantı:** Script, `9222` portu üzerinden açık olan tarayıcıya bağlanır.(Windows+R ye basıyoruz ve chrome.exe --remote-debugging-port=9222 --user-data- kodunu yapıştırıp sayfayı açıyoruz.)
-2.  **Sayfa Gezintisi:** 297 ile 750 arasındaki sayfalar sırayla taranır.
-3.  **Veri Ayıklama:** Liste sayfasından temel bilgiler, ilan detay sayfasından ise spesifik özellikler çekilir.
-4.  **Kayıt:** Veriler her sayfa sonunda `ankara_emlak_FINAL_FULL_KONUM_2.csv` dosyasına `UTF-8` kodlamasıyla eklenir.
+2.  **Sayfa Gezintisi:** x ile x arasındaki sayfalar sırayla taranır.( x kısmına istediğiniz gezmek istediğiniz sayfa aralığını giriniz)
+3.  **Veri Ayıklama:** Liste sayfasından temel bilgiler, ilan detay sayfasından ise spesifik özellikler çekilir. (Sayfa incele yaparak istediğiniz bilgilerin html kodunu ekleyerek görünmeyen bilgileri görünür kılabilirsiniz)
+4.  **Kayıt:** Veriler her sayfa sonunda `xxxxxxxxx.csv` dosyasına `UTF-8` kodlamasıyla eklenir.
 
-## ⚙️ Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 1. Projeyi klonlayın:
    ```bash
