@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 SU_ANKI_KLASOR = os.path.dirname(os.path.abspath(__file__))
 CSV_FILE_PATH = os.path.join(
     SU_ANKI_KLASOR,
-    "ankara_emlak_FINAL_FULL_KONUM_3.csv"
+    "ankara_emlak_FINAL_FULL.csv"
 )
 
 
@@ -166,7 +166,7 @@ def main():
             print(f"HATA: Chrome bağlantısı kurulamadı! {e}")
             return
 
-        # HEPSİEMLAK ANKARA KİRALIK İLANLARI
+        # ANKARA KİRALIK İLANLARI
         for page_num in range(13, 300):
 
             target_url = (

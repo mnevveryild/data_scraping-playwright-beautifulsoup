@@ -18,14 +18,14 @@ def temizle_metin(metin):
 
 #main
 def main():
-    dosya_yolu = "ankara_emlak_FINAL_FULL_KONUM - Kopya.csv"
+    dosya_yolu = "ankara_emlak_FINAL_FULL - Kopya.csv"
 
     try:
         db = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="muni1234.",
-            database="ankara_full_4"
+            password="********",
+            database="ankara_full"
         )
 
         cursor = db.cursor()
